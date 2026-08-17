@@ -2042,14 +2042,13 @@ article.phase-card .phase-overview { height: 100%; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 9px;
   border: 0;
   border-radius: 999px;
   color: #fff;
   background: linear-gradient(120deg, var(--aqua), var(--cobalt));
   box-shadow: 0 16px 36px rgba(47, 91, 216, 0.22);
   font: inherit;
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 800;
 }
 
@@ -2307,7 +2306,7 @@ article.phase-card .phase-overview { height: 100%; }
   .apply-section { min-height: 760px; padding-bottom: 120px; }
   .apply-section > span { max-width: 290px; }
   .application-cta { width: min(340px, calc(100vw - 32px)); }
-  .application-button { width: 100%; min-height: 68px; padding-inline: 24px; font-size: 15px; }
+  .application-button { width: 100%; min-height: 68px; padding-inline: 24px; font-size: 17px; }
   .apply-mascot-trio { bottom: 34px; width: min(350px, calc(100vw - 24px)); }
   .recruit-footer { padding: 28px 18px; align-items: flex-start; flex-direction: column; }
 }

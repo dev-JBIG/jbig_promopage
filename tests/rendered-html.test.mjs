@@ -89,7 +89,7 @@ test("preserves recruitment page structure without fixing content counts", async
 
   assert.match(
     html,
-    /<a(?=[^>]*data-application-status="available")(?=[^>]*href="https:\/\/forms\.gle\/NiHDZCknBoba4wLn7")(?=[^>]*target="_blank")[^>]*>/i,
+    /<a(?=[^>]*data-application-status="available")(?=[^>]*href="https:\/\/forms\.gle\/NiHDZCknBoba4wLn7")(?=[^>]*target="_blank")[^>]*>\s*지원하기\s*<\/a>/i,
   );
   assert.doesNotMatch(html, /data-application-status="unavailable"/i);
   assert.doesNotMatch(html, /href=["']#["']/i);

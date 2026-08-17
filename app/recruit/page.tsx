@@ -189,7 +189,7 @@ export default function RecruitPage() {
             <span className="apply-mascot-trio" style={applyMascotTrioStyle} aria-hidden="true" />
             {recruitmentConfig.applicationUrl ? (
               <a className="application-button" data-application-status="available" href={recruitmentConfig.applicationUrl} target="_blank" rel="noopener noreferrer">
-                {recruitPageContent.apply.buttonLabel} <span aria-hidden="true">↗</span>
+                {recruitPageContent.apply.buttonLabel}
               </a>
             ) : (
               <button className="application-button is-disabled" type="button" data-application-status="unavailable" disabled aria-disabled="true">
