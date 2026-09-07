@@ -89,9 +89,10 @@ test("preserves recruitment page structure without fixing content counts", async
 
   assert.match(
     html,
-    /<a(?=[^>]*data-application-status="available")(?=[^>]*href="https:\/\/forms\.gle\/NiHDZCknBoba4wLn7")(?=[^>]*target="_blank")[^>]*>\s*지원하기\s*<\/a>/i,
+    /<button(?=[^>]*class="application-button is-disabled")(?=[^>]*data-application-status="unavailable")(?=[^>]*disabled)(?=[^>]*aria-disabled="true")[^>]*>\s*모집 마감\s*<\/button>/i,
   );
-  assert.doesNotMatch(html, /data-application-status="unavailable"/i);
+  assert.doesNotMatch(html, /data-application-status="available"/i);
+  assert.doesNotMatch(html, /https:\/\/forms\.gle\/NiHDZCknBoba4wLn7/i);
   assert.doesNotMatch(html, /href=["']#["']/i);
   assert.match(html, /<a(?=[^>]*href="#recruit-main")[^>]*>/i);
   assert.match(html, /<main(?=[^>]*id="recruit-main")(?=[^>]*tabindex="-1")[^>]*>/i);

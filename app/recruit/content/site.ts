@@ -98,9 +98,9 @@ export type RecruitmentConfig = {
 };
 
 export const recruitmentConfig: RecruitmentConfig = {
-  status: "open",
-  statusLabel: "모집 중",
+  status: "closed",
+  statusLabel: "모집 마감",
   period: null,
   eligibility: null,
-  applicationUrl: "https://forms.gle/NiHDZCknBoba4wLn7",
+  applicationUrl: null,
 };
