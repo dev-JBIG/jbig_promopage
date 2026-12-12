@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+npm run build
+test -s dist/deploy/index.html
+
+# Keep the site's /recruit/ asset paths in the Figma static bundle.
+bundle=$(mktemp -d dist/figma.XXXXXX)
+cp -R dist/deploy "$bundle/recruit"
+echo '<meta http-equiv="refresh" content="0;url=/recruit/">' > "$bundle/index.html"
+exec figma make "${1:-deploy}" --build-dir "$bundle"
